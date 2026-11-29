@@ -4,7 +4,7 @@ Prime Clock Sieve, version 013, generates all primes up to a user-supplied limit
 
 ## Research origin
 
-The project began with my experiments on sums of remainders. Each divisor acts as a clock whose phase advances as the candidate increases. A zero remainder signals a multiple. The workbook's K column tracks changes in the sum of remainders. The author's proposal to use only prime-period clocks guided the tests that led to this generator.
+The project began with my experiments on sums of remainders. Each divisor acts as a clock whose phase advances as the candidate increases. A zero remainder signals a multiple. The workbook's K column tracks changes in the sum of remainders. My proposal to use only prime-period clocks guided the tests that led to this generator.
 
 The C implementation uses established techniques, including a segmented sieve and a modulo-30 wheel. It represents clock resets as composite markings, uses periodic masks for small primes, and restricts large-factor markings to prime cofactor pairs when the cube-root bound allows it. Version 013 also reuses decimal prefixes and writes CRLF directly on Windows when output is redirected. The contribution documented here is the design path from the spreadsheet experiments to this implementation and the measured performance of the resulting program.
 
