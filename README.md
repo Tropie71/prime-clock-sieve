@@ -32,3 +32,8 @@ Medians of 3–7 runs on the same Windows PC with one thread. The reference is [
 The NUL trial measures generation and decimal formatting with the output discarded. File timings use normal Windows buffering. In a separate streaming check, the complete prime text through 10 billion matched primesieve byte for byte after the interactive header was removed. It contained 455,052,511 primes in 5,403,267,048 bytes.
 
 See `benchmark-formatting.csv` and `benchmark-final.csv` for the measurements and the tests of individual formatting changes.
+
+
+## Citation
+
+If you reference this project, please cite **Prime Clock Sieve** by **Pietro Onofri** and link to [this repository](https://github.com/Tropie71/prime-clock-sieve).
