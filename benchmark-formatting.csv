@@ -1,0 +1,4 @@
+limite,destinazione,prove,009_ms,prefissi_ms,CRLF_ms,combinata_ms,primesieve_ms
+100000000,file,7,287.3,260.37,110.52,70.68,361.48
+100000000,NUL,7,83.05,64.73,78.91,32.7,134.15
+1000000000,NUL,5,714.94,585.81,574.7,260.65,1270.79
