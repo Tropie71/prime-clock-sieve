@@ -17,7 +17,7 @@ gcc -std=c17 -O3 -mtune=haswell -Wall -Wextra -Wpedantic -static -o prime-clock-
 .\prime-clock-sieve.exe
 ```
 
-Enter an integer from 0 to 10000000000 when prompted. Pass `--conta` to count primes without printing the list. The program writes its final count to standard error. The generator selects AVX2 at runtime and has a scalar fallback.
+Enter an integer from 0 to 10000000000 when prompted. Pass `--count` to count primes without printing the list. The earlier `--conta` option is also supported. The program writes its final count to standard error. The generator selects AVX2 at runtime and has a scalar fallback.
 
 ## Measured performance
 
